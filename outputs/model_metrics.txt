@@ -1,0 +1,4 @@
+                      Model        MAE          MSE        RMSE  R2 Score
+Gradient Boosting Regressor 132.711409 6.111109e+04  247.206574  0.992728
+    Random Forest Regressor 142.279611 8.454129e+04  290.759855  0.989940
+          Linear Regression 802.664268 1.316867e+06 1147.548446  0.843296
